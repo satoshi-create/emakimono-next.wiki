@@ -1,5 +1,3 @@
-[💀 Kusōzu](MVP-Emaki-Scrolls/Kusozu)
-
 # 🎨 MVP Emaki Scrolls
 
 This section introduces the **Minimum Viable Scrolls (MVS)** that are currently implemented in this project.  
@@ -12,7 +10,7 @@ Each scroll represents a different aspect of Japanese emaki culture — from hum
 Often called “Japan’s oldest manga,” this playful emaki depicts anthropomorphic animals such as frogs, rabbits, and monkeys engaging in sumo wrestling, archery, and other human-like activities.  
 It’s not just humorous — it also reflects subtle satire and social commentary.
 
-🔗 [Read more →](MVP-Emaki-Scrolls/test)
+🔗 [Read more →](test)
 
 ---
 
@@ -22,7 +20,7 @@ A profoundly philosophical scroll that visually represents the Buddhist theme of
 It portrays the decomposition of a noblewoman’s body across nine stages, encouraging meditation on life, death, and attachment.  
 This emaki has inspired recent pop culture, such as the *Jujutsu Kaisen* manga.
 
-🔗 [Read more →](MVP-Emaki-Scrolls/Kusōzu)
+🔗 [Read more →](Kusōzu)
 
 ---
 
