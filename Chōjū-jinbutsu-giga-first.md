@@ -41,7 +41,7 @@ This section will contain image previews, frame-by-frame analysis, and interpret
 
 ## 🔗 View the Scroll Online
 
-🎨 [Open the Scroll Viewer →](https://emakimono.com/Ch%C5%8Dj%C5%AB-jinbutsu-giga_first)
+🎨 [[Open the Scroll Viewer →](https://emakimono.com/Ch%C5%8Dj%C5%AB-jinbutsu-giga_first)](https://emakimono.com/Ch%C5%8Dj%C5%AB-jinbutsu-giga_first)
 
 You can explore the full scroll interactively with chapter markers and text overlays.
 
