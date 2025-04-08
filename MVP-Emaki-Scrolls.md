@@ -26,13 +26,14 @@ This emaki has inspired recent pop culture, such as the *Jujutsu Kaisen* manga.
 
 ## 📁 Structure of Each Scroll Page
 
-Each individual scroll page includes:
+Each scroll page includes the following sections:
 
-- Overview of the historical background
-- Sample images (Cloudinary optimized)
-- Chapter breakdowns with English/Japanese titles
-- Cultural or philosophical interpretations
-- Technical notes (e.g. image sizing, scroll width)
+- **Scroll Overview**: A brief introduction to the historical context and main themes.
+- **Chapter Titles**: A breakdown of the scroll into sections or "chapters" with titles.
+- **Scene-by-Scene Commentary**: Detailed explanations of each chapter, including cultural, artistic, or philosophical insights.
+- **See Other Volumes**: Links to other related scrolls or volumes in the series.
+- **Characters**: Key figures appearing in the scroll (animals, monks, nobles, etc.).
+- **Additional Metadata**: Technical or scholarly info such as author, period, collection, and image sources.
 
 You can access them via the links above or directly from the sidebar.
 
