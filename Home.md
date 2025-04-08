@@ -17,11 +17,10 @@ This open-source project reimagines traditional Japanese picture scrolls (*emaki
 
 ## 🔧 Tech Stack
 
-- **Next.js** (latest version)  
-- **TypeScript**  
-- **PixiJS** for performant image rendering  
-- **Supabase** for backend and data storage  
-- **GitHub Pages** for future documentation hosting  
+- **Next.js**
+- **React.js**
+- **JSON**
+- **Cloudinary**
 
 ---
 
