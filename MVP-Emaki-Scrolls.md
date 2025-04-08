@@ -10,7 +10,7 @@ Each scroll represents a different aspect of Japanese emaki culture — from hum
 Often called “Japan’s oldest manga,” this playful emaki depicts anthropomorphic animals such as frogs, rabbits, and monkeys engaging in sumo wrestling, archery, and other human-like activities.  
 It’s not just humorous — it also reflects subtle satire and social commentary.
 
-🔗 [Read more →](test)
+🔗 [Read more →](Chōjū-jinbutsu-giga)
 
 ---
 
