@@ -1,3 +1,5 @@
+[💀 Kusōzu](MVP-Emaki-Scrolls/Kusozu)
+
 # 🎨 MVP Emaki Scrolls
 
 This section introduces the **Minimum Viable Scrolls (MVS)** that are currently implemented in this project.  
