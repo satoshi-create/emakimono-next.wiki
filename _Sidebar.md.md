@@ -6,5 +6,5 @@
 - [🧾 Data Format](Data-Format)
 - [🌐 i18n Guide](i18n-Guide)
 - [🎨 MVP Emaki Scrolls](MVP-Emaki-Scrolls)
-- [📜 Chōjū-jinbutsu-giga first（MVP）](Choju-jinbutsu-giga)
+- [📜 Chōjū-jinbutsu-giga first（MVP）](Chōjū-jinbutsu-giga-first)
 - [💀 Kusōzu（MVP）](Kusōzu)
