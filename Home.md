@@ -28,6 +28,7 @@ This open-source project reimagines traditional Japanese picture scrolls (*emaki
 
 This Wiki provides detailed guidance for contributors and users:
 
+- [What is Emaki?](./What-is-Emaki)
 - [Getting Started](./Getting-Started): Set up the development environment  
 - [Project Structure](./Project-Structure): Directory layout and key components  
 - [Data Format](./Data-Format): Emaki data format and JSON structure  
