@@ -1,6 +1,7 @@
 # 📚 Emaki Viewer Wiki
 
 - [🏠 Home](Home)
+- [🏠 What is Emaki?](What-is-Emaki%3F)
 - [🚀 Getting Started](Getting-Started)
 - [🗂️ Project Structure](Project-Structure)
 - [🧾 Data Format](Data-Format)
