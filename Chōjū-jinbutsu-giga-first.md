@@ -49,7 +49,7 @@ You can explore the full scroll interactively with chapter markers and text over
 
 ## 🔗 See Other Volumes
 
-- 💀 [Kusōzu (Nine Stages of Decay)](Kusozu)
+- 💀 [Kusōzu (Nine Stages of Decay)](../Kusōzu)
 - 📖 [Back to MVP Emaki Scrolls](../MVP-Emaki-Scrolls)
 
 ---
