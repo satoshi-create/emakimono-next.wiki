@@ -43,8 +43,9 @@ We plan to provide frame-level descriptions, cultural insights, and visual refer
 
 ## 🔗 See Other Scrolls
 
-- 🌾 [[Chōjū-jinbutsu-giga (Frolicking Animals)](https://chatgpt.com/c/Choju-jinbutsu-giga)](Choju-jinbutsu-giga)
-- 📖 [[Back to MVP Emaki Scrolls](https://chatgpt.com/MVP-Emaki-Scrolls)](../MVP-Emaki-Scrolls)
+- 🌾 [[Chōjū-jinbutsu-giga (Frolicking Animals)](../Chōjū-jinbutsu-giga-first)](Chōjū-jinbutsu-giga-first)
+- 📖 [[Back to MVP Emaki Scrolls](../MVP-Emaki-Scrolls)](MVP-Emaki-Scrolls)
+
 
 ---
 
@@ -67,7 +68,7 @@ We plan to provide frame-level descriptions, cultural insights, and visual refer
 
 ## 🔗 View the Scroll Online
 
-🎨 [[Launch Emaki Viewer →](https://emakimono.com/viewer?scroll=kusozu_kyoto)](https://emakimono.com/viewer?scroll=kusozu_kyoto)  
+🎨 [[Launch Emaki Viewer →](https://emakimono.com/kusouzumaki)](https://emakimono.com/kusouzumaki)  
 Experience the scroll with multilingual captions and chapter navigation.
 
 ---
