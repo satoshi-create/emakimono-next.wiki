@@ -28,13 +28,13 @@ This open-source project reimagines traditional Japanese picture scrolls (*emaki
 
 This Wiki provides detailed guidance for contributors and users:
 
-- [What is Emaki?](./What-is-Emaki)
-- [Getting Started](./Getting-Started): Set up the development environment  
-- [Project Structure](./Project-Structure): Directory layout and key components  
-- [Data Format](./Data-Format): Emaki data format and JSON structure  
-- [i18n Guide](./i18n-Guide): Internationalization and localization  
-- [Contributing Guide](./Contributing-Guide): How to contribute  
-- [MVP Emaki Scrolls](./MVP-Emaki-Scrolls): Sample emaki scrolls and background  
+- [🏠 Home](Home) : You are here! This is the central hub of the project wiki.
+- [🏠 What is Emaki?](What-is-Emaki%3F) : A cultural and historical introduction to Japanese picture scrolls (emaki) and their significance.
+- [🚀 Getting Started](Getting-Started) : Quick setup instructions for developers and contributors. Learn how to clone the repo and run the app locally.
+- [🗂️ Project Structure](Project-Structure) : Understand the directory layout, component hierarchy, and where each type of data lives in the codebase.
+- [🧾 Data Format](Data-Format) : Explanation of the JSON structures used for metadata and chapter texts, including example schemas.
+- [🌐 i18n Guide](i18n-Guide) : How internationalization is implemented in the project. Add translations or contribute new locales.
+- [🎨 MVP Emaki Scrolls](MVP-Emaki-Scrolls) : A curated list of minimum viable scrolls that showcase the diversity of emaki storytelling.
 
 ---
 
