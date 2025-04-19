@@ -2,7 +2,7 @@
 
 - [🏠 Home](Home)
 - [🏠 What is Emaki?](What-is-Emaki%3F)
-- [ 📍 Roadmap](Roadmap)
+- [ 📍 Contribution Roadmap](Roadmap)
 - [🚀 Getting Started](Getting-Started)
 - [🗂️ Project Structure](Project-Structure)
 - [🧾 Data Format](Data-Format)
