@@ -3,10 +3,10 @@
 
 | Phase   | Ideal Tasks for Contributors        | Label               |
 |---------|-------------------------------------|--------------------|
-| Phase 1 | Refactoring, TS migration           | `refactor`, `typescript` |
-| Phase 2 | Schema design, Supabase integration | `data`, `schema`   |
-| Phase 3 | UI/UX, map integration              | `ux`, `gis`, `feature` |
-| Phase 4 | Translation, docs, i18n             | `i18n`, `docs`, `global` |
+| [Phase 1](#phase-1-refactor-oss-foundation) | Refactoring, TS migration           | `refactor`, `typescript` |
+| [Phase 2](#phase-2-redesign-data-architecture)| Schema design, Supabase integration | `data`, `schema`   |
+| [Phase 3](#phase-3-build-interactive-ux) | UI/UX, map integration              | `ux`, `gis`, `feature` |
+|[Phase 4](#phase-4-international--cultural-expansion) | Translation, docs, i18n             | `i18n`, `docs`, `global` |
 
 > Issue numbers and labels are examples—please adapt to your project.
 
